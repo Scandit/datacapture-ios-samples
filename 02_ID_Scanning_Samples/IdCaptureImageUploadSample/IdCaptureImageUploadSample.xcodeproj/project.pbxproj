@@ -7,20 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5E9E48A5B45D9355FBFA5C9F /* ScanditIDC in Frameworks */ = {isa = PBXBuildFile; productRef = F3024A868803BB69D20F7FBF /* ScanditIDC */; };
 		65203CA02577F956006246C6 /* SampleCode.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 65203C9F2577F956006246C6 /* SampleCode.xcconfig */; };
 		65E5372F238545E0002CA693 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E5372E238545E0002CA693 /* AppDelegate.swift */; };
 		65E53731238545E0002CA693 /* ScanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E53730238545E0002CA693 /* ScanViewController.swift */; };
 		65E53736238545E2002CA693 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 65E53735238545E2002CA693 /* Assets.xcassets */; };
 		65E53739238545E2002CA693 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 65E53737238545E2002CA693 /* LaunchScreen.storyboard */; };
-		974748C38603042B301FFE22 /* ScanditIDC in Frameworks */ = {isa = PBXBuildFile; productRef = 604148379D10C694EC73470A /* ScanditIDC */; };
+		8EE64BAA85D38AD46B0DC2D3 /* ScanditIdCapture in Frameworks */ = {isa = PBXBuildFile; productRef = D96048739232580BDB3EDDF3 /* ScanditIdCapture */; };
 		9C5D3F0A29DF1546006CC2B5 /* SDCDateResult+DateFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5D3F0929DF1545006CC2B5 /* SDCDateResult+DateFormatter.swift */; };
-		B0524C049BB3284ECB341AAD /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8D8142728C9B83B60FABF90D /* ScanditCaptureCore */; };
 		BBBBBBBBBBBB000000000002 /* UIImage+DocumentImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000002 /* UIImage+DocumentImage.swift */; };
 		BBBBBBBBBBBB000000000003 /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000003 /* ResultViewController.swift */; };
 		BBBBBBBBBBBB000000000004 /* DocumentTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000004 /* DocumentTile.swift */; };
 		BBBBBBBBBBBB000000000005 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000005 /* DocumentPicker.swift */; };
+		CA204D689BD5CC4AE3777ED8 /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 86A54FECB556C3274CE4F477 /* ScanditCaptureCore */; };
 		F8A86F71FE5B41859484072A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12442EB1AD6E46EAA2DEF01E /* SceneDelegate.swift */; };
-		FB5F4B74B684FCE5267AF98A /* ScanditIdCapture in Frameworks */ = {isa = PBXBuildFile; productRef = FB6F4023BFF63C55E1816639 /* ScanditIdCapture */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,9 +67,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B0524C049BB3284ECB341AAD /* ScanditCaptureCore in Frameworks */,
-				FB5F4B74B684FCE5267AF98A /* ScanditIdCapture in Frameworks */,
-				974748C38603042B301FFE22 /* ScanditIDC in Frameworks */,
+				CA204D689BD5CC4AE3777ED8 /* ScanditCaptureCore in Frameworks */,
+				8EE64BAA85D38AD46B0DC2D3 /* ScanditIdCapture in Frameworks */,
+				5E9E48A5B45D9355FBFA5C9F /* ScanditIDC in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,9 +170,9 @@
 			);
 			name = IdCaptureImageUploadSample;
 			packageProductDependencies = (
-				8D8142728C9B83B60FABF90D /* ScanditCaptureCore */,
-				FB6F4023BFF63C55E1816639 /* ScanditIdCapture */,
-				604148379D10C694EC73470A /* ScanditIDC */,
+				86A54FECB556C3274CE4F477 /* ScanditCaptureCore */,
+				D96048739232580BDB3EDDF3 /* ScanditIdCapture */,
+				F3024A868803BB69D20F7FBF /* ScanditIDC */,
 			);
 			productName = CaptureIdSimpleSample;
 			productReference = 65E5372B238545E0002CA693 /* IdCaptureImageUploadSample.app */;
@@ -207,7 +207,7 @@
 			);
 			mainGroup = 65E53722238545E0002CA693;
 			packageReferences = (
-				52DE44C6A727001042CD6345 /* XCRemoteSwiftPackageReference "datacapture-spm" */,
+				E8D94F019B47A79F6C5B8897 /* XCRemoteSwiftPackageReference "datacapture-spm" */,
 			);
 			productRefGroup = 65E5372C238545E0002CA693 /* Products */;
 			projectDirPath = "";
@@ -495,31 +495,31 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		52DE44C6A727001042CD6345 /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
+		E8D94F019B47A79F6C5B8897 /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Scandit/datacapture-spm";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 8.7.2;
+				minimumVersion = 8.7.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		604148379D10C694EC73470A /* ScanditIDC */ = {
+		86A54FECB556C3274CE4F477 /* ScanditCaptureCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 52DE44C6A727001042CD6345 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
-			productName = ScanditIDC;
-		};
-		8D8142728C9B83B60FABF90D /* ScanditCaptureCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 52DE44C6A727001042CD6345 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = E8D94F019B47A79F6C5B8897 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditCaptureCore;
 		};
-		FB6F4023BFF63C55E1816639 /* ScanditIdCapture */ = {
+		D96048739232580BDB3EDDF3 /* ScanditIdCapture */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 52DE44C6A727001042CD6345 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = E8D94F019B47A79F6C5B8897 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditIdCapture;
+		};
+		F3024A868803BB69D20F7FBF /* ScanditIDC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E8D94F019B47A79F6C5B8897 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			productName = ScanditIDC;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

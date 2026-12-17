@@ -7,10 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		20DC4C17BDE00060067AEFE1 /* ScanditBarcodeCapture in Frameworks */ = {isa = PBXBuildFile; productRef = 1CEB494CA0AC0B3EB6C68CA6 /* ScanditBarcodeCapture */; };
-		3C3644EE9847A3393444734F /* ScanditLabelCaptureText in Frameworks */ = {isa = PBXBuildFile; productRef = 171643C98F0FF3CB1FAE16BC /* ScanditLabelCaptureText */; };
-		550E41DF87678A7DE57CC737 /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 323E4261BD02EEADFA65183B /* ScanditCaptureCore */; };
-		A96944CF91F59015E403E793 /* ScanditLabelCapture in Frameworks */ = {isa = PBXBuildFile; productRef = 69FD4182A002F60DA2D83851 /* ScanditLabelCapture */; };
+		6409470AB4BF7C71FD9FE481 /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 31A1415587568DFD3E35B644 /* ScanditCaptureCore */; };
+		675E41CFA14EA58798584127 /* ScanditLabelCaptureText in Frameworks */ = {isa = PBXBuildFile; productRef = 0D964758BE8E9E08D9AA2E03 /* ScanditLabelCaptureText */; };
+		806A44F0AA95ECC1F7325EC4 /* ScanditLabelCapture in Frameworks */ = {isa = PBXBuildFile; productRef = F1C34BF3B90474A4466BE61D /* ScanditLabelCapture */; };
+		C89B45038A553D19949C0A9B /* ScanditBarcodeCapture in Frameworks */ = {isa = PBXBuildFile; productRef = AA444725B3AA2DF28A1C6A7B /* ScanditBarcodeCapture */; };
 		DC8FDD612C949DF600DD816E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC8FDD602C949DF600DD816E /* AppDelegate.swift */; };
 		DC8FDD682C949DF600DD816E /* Base in Resources */ = {isa = PBXBuildFile; fileRef = DC8FDD672C949DF600DD816E /* Base */; };
 		DC8FDD6A2C949DF700DD816E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC8FDD692C949DF700DD816E /* Assets.xcassets */; };
@@ -50,10 +50,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3C3644EE9847A3393444734F /* ScanditLabelCaptureText in Frameworks */,
-				550E41DF87678A7DE57CC737 /* ScanditCaptureCore in Frameworks */,
-				A96944CF91F59015E403E793 /* ScanditLabelCapture in Frameworks */,
-				20DC4C17BDE00060067AEFE1 /* ScanditBarcodeCapture in Frameworks */,
+				675E41CFA14EA58798584127 /* ScanditLabelCaptureText in Frameworks */,
+				6409470AB4BF7C71FD9FE481 /* ScanditCaptureCore in Frameworks */,
+				806A44F0AA95ECC1F7325EC4 /* ScanditLabelCapture in Frameworks */,
+				C89B45038A553D19949C0A9B /* ScanditBarcodeCapture in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -134,10 +134,10 @@
 			);
 			name = LabelCaptureSimpleSample;
 			packageProductDependencies = (
-				171643C98F0FF3CB1FAE16BC /* ScanditLabelCaptureText */,
-				323E4261BD02EEADFA65183B /* ScanditCaptureCore */,
-				69FD4182A002F60DA2D83851 /* ScanditLabelCapture */,
-				1CEB494CA0AC0B3EB6C68CA6 /* ScanditBarcodeCapture */,
+				0D964758BE8E9E08D9AA2E03 /* ScanditLabelCaptureText */,
+				31A1415587568DFD3E35B644 /* ScanditCaptureCore */,
+				F1C34BF3B90474A4466BE61D /* ScanditLabelCapture */,
+				AA444725B3AA2DF28A1C6A7B /* ScanditBarcodeCapture */,
 			);
 			productName = PriceWeightLabelCaptureSample;
 			productReference = DC8FDD5D2C949DF600DD816E /* LabelCaptureSimpleSample.app */;
@@ -168,7 +168,7 @@
 			);
 			mainGroup = DC8FDD542C949DF600DD816E;
 			packageReferences = (
-				76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */,
+				452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */,
 			);
 			productRefGroup = DC8FDD5E2C949DF600DD816E /* Products */;
 			projectDirPath = "";
@@ -429,35 +429,35 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
+		452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Scandit/datacapture-spm";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 8.7.5;
+				minimumVersion = 8.7.6;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		171643C98F0FF3CB1FAE16BC /* ScanditLabelCaptureText */ = {
+		0D964758BE8E9E08D9AA2E03 /* ScanditLabelCaptureText */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = 452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditLabelCaptureText;
 		};
-		1CEB494CA0AC0B3EB6C68CA6 /* ScanditBarcodeCapture */ = {
+		31A1415587568DFD3E35B644 /* ScanditCaptureCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
-			productName = ScanditBarcodeCapture;
-		};
-		323E4261BD02EEADFA65183B /* ScanditCaptureCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = 452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditCaptureCore;
 		};
-		69FD4182A002F60DA2D83851 /* ScanditLabelCapture */ = {
+		AA444725B3AA2DF28A1C6A7B /* ScanditBarcodeCapture */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 76F54E3EB542C9082B122B07 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = 452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			productName = ScanditBarcodeCapture;
+		};
+		F1C34BF3B90474A4466BE61D /* ScanditLabelCapture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 452541779E065E546B6A8CE4 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditLabelCapture;
 		};
 /* End XCSwiftPackageProductDependency section */

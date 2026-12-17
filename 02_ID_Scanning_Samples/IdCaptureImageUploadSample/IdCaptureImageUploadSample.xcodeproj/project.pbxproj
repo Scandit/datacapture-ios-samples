@@ -7,19 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		13614BC0A11C66FF30E47A4A /* ScanditIDC in Frameworks */ = {isa = PBXBuildFile; productRef = D99B4520B58638B86329F0AE /* ScanditIDC */; };
+		1DE643A181AACC82CAB065F7 /* ScanditIDC in Frameworks */ = {isa = PBXBuildFile; productRef = 598B46F9B09D7E3037D78428 /* ScanditIDC */; };
+		2EAF4D089269F1F171C4C859 /* ScanditIdCapture in Frameworks */ = {isa = PBXBuildFile; productRef = 77124DCA9734D4FA8D962C0D /* ScanditIdCapture */; };
 		65203CA02577F956006246C6 /* SampleCode.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 65203C9F2577F956006246C6 /* SampleCode.xcconfig */; };
 		65E5372F238545E0002CA693 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E5372E238545E0002CA693 /* AppDelegate.swift */; };
 		65E53731238545E0002CA693 /* ScanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E53730238545E0002CA693 /* ScanViewController.swift */; };
 		65E53736238545E2002CA693 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 65E53735238545E2002CA693 /* Assets.xcassets */; };
 		65E53739238545E2002CA693 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 65E53737238545E2002CA693 /* LaunchScreen.storyboard */; };
-		8BAE48E1BC75F9A44A52DB93 /* ScanditIdCapture in Frameworks */ = {isa = PBXBuildFile; productRef = 043547D3B4CFDDB1E9AE3251 /* ScanditIdCapture */; };
+		96C7411CB4398C881C7F410D /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9DC2431BB8751BF355D36422 /* ScanditCaptureCore */; };
 		9C5D3F0A29DF1546006CC2B5 /* SDCDateResult+DateFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5D3F0929DF1545006CC2B5 /* SDCDateResult+DateFormatter.swift */; };
 		BBBBBBBBBBBB000000000002 /* UIImage+DocumentImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000002 /* UIImage+DocumentImage.swift */; };
 		BBBBBBBBBBBB000000000003 /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000003 /* ResultViewController.swift */; };
 		BBBBBBBBBBBB000000000004 /* DocumentTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000004 /* DocumentTile.swift */; };
 		BBBBBBBBBBBB000000000005 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAA000000000005 /* DocumentPicker.swift */; };
-		E9F143EA9F1E14163F681305 /* ScanditCaptureCore in Frameworks */ = {isa = PBXBuildFile; productRef = 32CB4E09AB0BBD086B740A12 /* ScanditCaptureCore */; };
 		F8A86F71FE5B41859484072A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12442EB1AD6E46EAA2DEF01E /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
@@ -67,9 +67,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E9F143EA9F1E14163F681305 /* ScanditCaptureCore in Frameworks */,
-				8BAE48E1BC75F9A44A52DB93 /* ScanditIdCapture in Frameworks */,
-				13614BC0A11C66FF30E47A4A /* ScanditIDC in Frameworks */,
+				96C7411CB4398C881C7F410D /* ScanditCaptureCore in Frameworks */,
+				2EAF4D089269F1F171C4C859 /* ScanditIdCapture in Frameworks */,
+				1DE643A181AACC82CAB065F7 /* ScanditIDC in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,9 +170,9 @@
 			);
 			name = IdCaptureImageUploadSample;
 			packageProductDependencies = (
-				32CB4E09AB0BBD086B740A12 /* ScanditCaptureCore */,
-				043547D3B4CFDDB1E9AE3251 /* ScanditIdCapture */,
-				D99B4520B58638B86329F0AE /* ScanditIDC */,
+				9DC2431BB8751BF355D36422 /* ScanditCaptureCore */,
+				77124DCA9734D4FA8D962C0D /* ScanditIdCapture */,
+				598B46F9B09D7E3037D78428 /* ScanditIDC */,
 			);
 			productName = CaptureIdSimpleSample;
 			productReference = 65E5372B238545E0002CA693 /* IdCaptureImageUploadSample.app */;
@@ -207,7 +207,7 @@
 			);
 			mainGroup = 65E53722238545E0002CA693;
 			packageReferences = (
-				3A194DB696C8A6556318952E /* XCRemoteSwiftPackageReference "datacapture-spm" */,
+				780F4ADE857F2EE6D27F0B75 /* XCRemoteSwiftPackageReference "datacapture-spm" */,
 			);
 			productRefGroup = 65E5372C238545E0002CA693 /* Products */;
 			projectDirPath = "";
@@ -495,31 +495,31 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		3A194DB696C8A6556318952E /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
+		780F4ADE857F2EE6D27F0B75 /* XCRemoteSwiftPackageReference "datacapture-spm" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Scandit/datacapture-spm";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 8.7.5;
+				minimumVersion = 8.7.6;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		043547D3B4CFDDB1E9AE3251 /* ScanditIdCapture */ = {
+		598B46F9B09D7E3037D78428 /* ScanditIDC */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 3A194DB696C8A6556318952E /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = 780F4ADE857F2EE6D27F0B75 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			productName = ScanditIDC;
+		};
+		77124DCA9734D4FA8D962C0D /* ScanditIdCapture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 780F4ADE857F2EE6D27F0B75 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditIdCapture;
 		};
-		32CB4E09AB0BBD086B740A12 /* ScanditCaptureCore */ = {
+		9DC2431BB8751BF355D36422 /* ScanditCaptureCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 3A194DB696C8A6556318952E /* XCRemoteSwiftPackageReference "datacapture-spm" */;
+			package = 780F4ADE857F2EE6D27F0B75 /* XCRemoteSwiftPackageReference "datacapture-spm" */;
 			productName = ScanditCaptureCore;
-		};
-		D99B4520B58638B86329F0AE /* ScanditIDC */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 3A194DB696C8A6556318952E /* XCRemoteSwiftPackageReference "datacapture-spm" */;
-			productName = ScanditIDC;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
